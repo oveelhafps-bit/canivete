@@ -1,1 +1,80 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Canivete</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#3a4029;color:#eef0e8;font:600 22px/1.4 system-ui,sans-serif;text-align:center;padding:24px}</style></head><body><p>Canivete<br>O site entra no ar em instantes.</p></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Canivete: três ferramentas pra resolver o dia</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Fala que eu resolvo, É golpe? e Janta: três sites grátis pra resolver o seu dia.">
+<meta name="theme-color" content="#3d4630">
+<link rel="canonical" href="https://oveelhafps-bit.github.io/canivete/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Canivete: três ferramentas pra resolver o seu dia">
+<meta property="og:description" content="Fala que eu resolvo, É golpe? e Janta. Três sites grátis, sem cadastro.">
+<meta property="og:url" content="https://oveelhafps-bit.github.io/canivete/">
+<meta property="og:image" content="https://oveelhafps-bit.github.io/canivete/img/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="pula" href="#abrir">Pular para as ferramentas</a>
+
+<main id="inicio">
+  <section id="cena" aria-label="Canivete">
+    <div id="palco">
+      <h1 id="marca">Canivete</h1>
+      <img id="retrato" src="img/faca.webp" alt="" width="780" height="1100" hidden>
+      <canvas id="faca" aria-hidden="true"></canvas>
+      <div id="bolsa" aria-hidden="true"></div>
+
+      <div class="quadro" data-q="0" id="abrir">
+        <p class="lema">Três ferramentas pra resolver o seu dia.</p>
+        <div class="chaves">
+          <a class="chave" href="https://oveelhafps-bit.github.io/fala-que-eu-resolvo/" data-abre="fala"><span class="ic" data-ic="mic"></span><b>Fala que eu resolvo</b><small>Fale tudo embolado, receba separado e pronto</small></a>
+          <a class="chave" href="https://oveelhafps-bit.github.io/e-golpe/" data-abre="golpe"><span class="ic" data-ic="lupa"></span><b>É golpe?</b><small>Confere mensagem, link, boleto e Pix</small></a>
+          <a class="chave" href="https://oveelhafps-bit.github.io/janta/" data-abre="janta"><span class="ic" data-ic="garfo"></span><b>Janta</b><small>Três opções com o que tem na geladeira</small></a>
+        </div>
+      </div>
+
+      <section class="quadro" data-q="1" aria-labelledby="q1">
+        <h2 id="q1">Fala que eu resolvo</h2>
+        <p>Diga tudo de uma vez, do seu jeito. Sai mensagem escrita, lista de compras e conta com data.</p>
+        <div class="mostra" id="m-fala" aria-hidden="true"></div>
+        <a class="bt" href="https://oveelhafps-bit.github.io/fala-que-eu-resolvo/" data-abre="fala">Falar agora</a>
+      </section>
+
+      <section class="quadro" data-q="2" aria-labelledby="q2">
+        <h2 id="q2">É golpe?</h2>
+        <p>Cole a mensagem ou mande o print. Ele mostra o que está errado e o que fazer.</p>
+        <div class="mostra" id="m-golpe" aria-hidden="true"></div>
+        <a class="bt" href="https://oveelhafps-bit.github.io/e-golpe/" data-abre="golpe">Conferir uma mensagem</a>
+      </section>
+
+      <section class="quadro" data-q="3" aria-labelledby="q3">
+        <h2 id="q3">Janta</h2>
+        <p>Foto da geladeira ou uns toques. Três opções com o que tem e o passo a passo com cronômetro.</p>
+        <div class="mostra" id="m-janta" aria-hidden="true"></div>
+        <a class="bt" href="https://oveelhafps-bit.github.io/janta/" data-abre="janta">Ver o que dá pra fazer</a>
+      </section>
+
+      <nav id="regua" aria-label="Partes da apresentação"><button data-vai="0" aria-label="Início"></button><button data-vai="1" aria-label="Fala que eu resolvo"></button><button data-vai="2" aria-label="É golpe?"></button><button data-vai="3" aria-label="Janta"></button></nav>
+    </div>
+  </section>
+</main>
+
+<footer class="faixa">
+  <div class="miolo rodape">
+    <p class="nome">Canivete</p>
+    <p>Três sites separados, grátis e sem cadastro. Cada um funciona sozinho e pode ir pra tela do celular.</p>
+    <p class="fino">Feito por oveelhagod.</p>
+  </div>
+</footer>
+<noscript><p style="position:fixed;inset:auto 0 0;padding:16px;background:#ff6a13;color:#1b1f10;margin:0">As animações precisam de JavaScript, mas os três botões acima funcionam sem ele.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
